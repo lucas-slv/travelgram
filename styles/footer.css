@@ -1,0 +1,10 @@
+footer {
+  display: flex;
+  padding-block: 24px;
+  font: var(--text-md);
+  gap: 24px;
+}
+
+footer > p {
+  margin-right: auto;
+}
