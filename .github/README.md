@@ -35,7 +35,7 @@ Esse projeto foi desenvolvido com as seguintes tecnologias:
 
 ## 🖥️ Layout
 
-Você pode acessar o layout desse projeto através [desse link](). É necessário ter uma conta no [Figma](www.figma.com/login) para acessá-lo.
+Você pode acessar o layout desse projeto através [desse link](https://lucas-slv.github.io/travelgram/). É necessário ter uma conta no [Figma](www.figma.com/login) para acessá-lo.
 
 <br>
 
@@ -48,3 +48,4 @@ Você pode acessar o layout desse projeto através [desse link](). É necessári
 ---
 
 Made with ♥ by Lucas Mendes :wave:
+
